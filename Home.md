@@ -9,6 +9,9 @@ Presentation https://docs.google.com/presentation/d/1dibfvIDZ84eqv0lycyKR8AIdgGm
 - Mount side sensor
 - remove all tape
 - wire management
+- laser cut new piece
+- stick laser cut piece down
+
 
 ## Software
 
