@@ -2,8 +2,14 @@ Welcome to the CambridgeIDP_group5 wiki!
 
 # TO DO
 ## Mechanical
-- Mount motors stably on prototype
-- Lifter
+- Mount pico
+- Mount battery
+- Mount side sensor
+- thread bottom of rod
+- insulate colour sensor
+- remove all tape
+- wire management
+- trim forklift
 
 ## Software
 
