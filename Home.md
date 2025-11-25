@@ -5,7 +5,6 @@ Welcome to the CambridgeIDP_group5 wiki!
 - Mount pico
 - Mount battery
 - Mount side sensor
-- thread bottom of rod
 - insulate colour sensor
 - remove all tape
 - wire management
