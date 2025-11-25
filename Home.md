@@ -7,10 +7,8 @@ Presentation https://docs.google.com/presentation/d/1dibfvIDZ84eqv0lycyKR8AIdgGm
 - Mount pico
 - Mount battery
 - Mount side sensor
-- insulate colour sensor
 - remove all tape
 - wire management
-- trim forklift
 
 ## Software
 
