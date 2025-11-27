@@ -7,9 +7,9 @@ Presentation https://docs.google.com/presentation/d/1dibfvIDZ84eqv0lycyKR8AIdgGm
 - Mount pico
 - Mount battery
 - Mount side sensor
+- mount button
 - remove all tape
 - wire management
-- laser cut new piece
 - stick laser cut piece down
 
 
