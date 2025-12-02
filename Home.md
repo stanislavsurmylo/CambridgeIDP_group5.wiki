@@ -4,13 +4,8 @@ Welcome to the CambridgeIDP_group5 wiki!
 Presentation https://docs.google.com/presentation/d/1dibfvIDZ84eqv0lycyKR8AIdgGmw0gxFwVOhaqjoFY4/edit?slide=id.p#slide=id.p
 
 ## Mechanical
-- Mount pico
-- Mount battery
-- Mount side sensor
-- mount button
 - remove all tape
 - wire management
-- stick laser cut piece down
 
 
 ## Software
